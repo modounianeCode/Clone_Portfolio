@@ -1,0 +1,3 @@
+-Initialiser le projet avec npx create-next-app@latest .
+-Installer des composants avec shadcn ui
+-Renommer layout.tsx et page.tsx en layout.jsx et page.jsx
